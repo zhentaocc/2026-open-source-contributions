@@ -4,19 +4,19 @@ GitHub 作者 [zhentaocc](https://github.com/zhentaocc) · 2026 年 1 月 1 日�
 
 ## 上游仓库汇总
 
-| Repo | PR 总数 | 已合并 | Open | Draft | 已关闭未合并 | 本人创建的 Issue |
+| Repo | PR 总数 | 本人创建的 Issue | 已合并 | Open | Draft | 已关闭未合并 |
 |---|---:|---:|---:|---:|---:|---:|
-| [lightseekorg/tokenspeed](https://github.com/lightseekorg/tokenspeed) | 59 | 28 | 5 | 4 | 22 | 3 |
-| [vllm-project/vllm](https://github.com/vllm-project/vllm) | 14 | 0 | 5 | 4 | 5 | 3 |
-| [sgl-project/sglang](https://github.com/sgl-project/sglang) | 9 | 4 | 0 | 0 | 5 | 1 |
-| [SemiAnalysisAI/InferenceX](https://github.com/SemiAnalysisAI/InferenceX) | 8 | 2 | 0 | 0 | 6 | 0 |
-| [ROCm/aiter](https://github.com/ROCm/aiter) | 7 | 4 | 1 | 0 | 2 | 0 |
-| [sgl-project/SpecForge](https://github.com/sgl-project/SpecForge) | 7 | 3 | 0 | 0 | 4 | 0 |
-| [verl-project/verl-SpeCo](https://github.com/verl-project/verl-SpeCo) | 2 | 0 | 1 | 1 | 0 | 1 |
-| [vllm-project/humming](https://github.com/vllm-project/humming) | 2 | 1 | 0 | 0 | 1 | 1 |
-| [llvm/llvm-project](https://github.com/llvm/llvm-project) | 1 | 0 | 0 | 0 | 1 | 0 |
-| [sgl-project/sgl-cookbook](https://github.com/sgl-project/sgl-cookbook) | 1 | 0 | 1 | 0 | 0 | 0 |
-| **合计** | **110** | **42** | **13** | **9** | **46** | **9** |
+| [lightseekorg/tokenspeed](https://github.com/lightseekorg/tokenspeed) | 59 | 3 | 28 | 5 | 4 | 22 |
+| [vllm-project/vllm](https://github.com/vllm-project/vllm) | 14 | 3 | 0 | 5 | 4 | 5 |
+| [sgl-project/sglang](https://github.com/sgl-project/sglang) | 9 | 1 | 4 | 0 | 0 | 5 |
+| [SemiAnalysisAI/InferenceX](https://github.com/SemiAnalysisAI/InferenceX) | 8 | 0 | 2 | 0 | 0 | 6 |
+| [ROCm/aiter](https://github.com/ROCm/aiter) | 7 | 0 | 4 | 1 | 0 | 2 |
+| [sgl-project/SpecForge](https://github.com/sgl-project/SpecForge) | 7 | 0 | 3 | 0 | 0 | 4 |
+| [verl-project/verl-SpeCo](https://github.com/verl-project/verl-SpeCo) | 2 | 1 | 0 | 1 | 1 | 0 |
+| [vllm-project/humming](https://github.com/vllm-project/humming) | 2 | 1 | 1 | 0 | 0 | 1 |
+| [llvm/llvm-project](https://github.com/llvm/llvm-project) | 1 | 0 | 0 | 0 | 0 | 1 |
+| [sgl-project/sgl-cookbook](https://github.com/sgl-project/sgl-cookbook) | 1 | 0 | 0 | 1 | 0 | 0 |
+| **合计** | **110** | **9** | **42** | **13** | **9** | **46** |
 
 ## 本人创建的 Issue
 
