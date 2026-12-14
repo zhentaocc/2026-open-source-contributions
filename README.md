@@ -1,22 +1,60 @@
-# 2026 年开源 PR 贡献清单
+# 2026 年开源 PR 与 Issue 贡献清单
 
-GitHub 作者 [zhentaocc](https://github.com/zhentaocc) · 2026 年 1 月 1 日至 12 月 13 日（上海时间）。按 PR 创建时间统计，状态截至 12 月 13 日。
+GitHub 作者 [zhentaocc](https://github.com/zhentaocc) · 2026 年 1 月 1 日至 12 月 13 日（上海时间）。按 PR 和 issue 的创建时间统计。PR 状态截至 12 月 13 日，issue 状态核对于 12 月 14 日。
 
 ## 上游仓库汇总
 
-| Repo | PR 总数 | 已合并 | Open | Draft | 已关闭未合并 |
-|---|---:|---:|---:|---:|---:|
-| [lightseekorg/tokenspeed](https://github.com/lightseekorg/tokenspeed) | 59 | 28 | 5 | 4 | 22 |
-| [vllm-project/vllm](https://github.com/vllm-project/vllm) | 14 | 0 | 5 | 4 | 5 |
-| [sgl-project/sglang](https://github.com/sgl-project/sglang) | 9 | 4 | 0 | 0 | 5 |
-| [SemiAnalysisAI/InferenceX](https://github.com/SemiAnalysisAI/InferenceX) | 8 | 2 | 0 | 0 | 6 |
-| [ROCm/aiter](https://github.com/ROCm/aiter) | 7 | 4 | 1 | 0 | 2 |
-| [sgl-project/SpecForge](https://github.com/sgl-project/SpecForge) | 7 | 3 | 0 | 0 | 4 |
-| [verl-project/verl-SpeCo](https://github.com/verl-project/verl-SpeCo) | 2 | 0 | 1 | 1 | 0 |
-| [vllm-project/humming](https://github.com/vllm-project/humming) | 2 | 1 | 0 | 0 | 1 |
-| [llvm/llvm-project](https://github.com/llvm/llvm-project) | 1 | 0 | 0 | 0 | 1 |
-| [sgl-project/sgl-cookbook](https://github.com/sgl-project/sgl-cookbook) | 1 | 0 | 1 | 0 | 0 |
-| **合计** | **110** | **42** | **13** | **9** | **46** |
+| Repo | PR 总数 | 已合并 | Open | Draft | 已关闭未合并 | 本人创建的 Issue |
+|---|---:|---:|---:|---:|---:|---:|
+| [lightseekorg/tokenspeed](https://github.com/lightseekorg/tokenspeed) | 59 | 28 | 5 | 4 | 22 | 3 |
+| [vllm-project/vllm](https://github.com/vllm-project/vllm) | 14 | 0 | 5 | 4 | 5 | 3 |
+| [sgl-project/sglang](https://github.com/sgl-project/sglang) | 9 | 4 | 0 | 0 | 5 | 1 |
+| [SemiAnalysisAI/InferenceX](https://github.com/SemiAnalysisAI/InferenceX) | 8 | 2 | 0 | 0 | 6 | 0 |
+| [ROCm/aiter](https://github.com/ROCm/aiter) | 7 | 4 | 1 | 0 | 2 | 0 |
+| [sgl-project/SpecForge](https://github.com/sgl-project/SpecForge) | 7 | 3 | 0 | 0 | 4 | 0 |
+| [verl-project/verl-SpeCo](https://github.com/verl-project/verl-SpeCo) | 2 | 0 | 1 | 1 | 0 | 1 |
+| [vllm-project/humming](https://github.com/vllm-project/humming) | 2 | 1 | 0 | 0 | 1 | 1 |
+| [llvm/llvm-project](https://github.com/llvm/llvm-project) | 1 | 0 | 0 | 0 | 1 | 0 |
+| [sgl-project/sgl-cookbook](https://github.com/sgl-project/sgl-cookbook) | 1 | 0 | 1 | 0 | 0 | 0 |
+| **合计** | **110** | **42** | **13** | **9** | **46** | **9** |
+
+## 本人创建的 Issue
+
+由 zhentaocc 在 5 个上游仓库创建，共 9 个，其中 4 个 Open、5 个 Closed。
+
+### lightseekorg/tokenspeed · 3 个 Issue
+
+| 创建日期 | 主题 | 状态 | Issue | 标题 |
+|---|---|---|---|---|
+| 2026-12-13 | MI355X 解码性能回退 | Open | [Issue #4591](https://github.com/lightseekorg/tokenspeed/issues/4591) | [Perf][AMD] Non-speculative decode 17-21% slower on MI355X since #4426 (GDN retained history auto-enabled) |
+| 2026-11-05 | EAGLE-4 / EAGLE-Harness 优化 | Open | [Issue #3068](https://github.com/lightseekorg/tokenspeed/issues/3068) | [Feature] EAGLE-4 / EAGLE-Harness performance on AMD MI355X (gfx950): optimization history and open items |
+| 2026-10-28 | EAGLE-4 / EAGLE-Harness 适配 | Closed | [Issue #2758](https://github.com/lightseekorg/tokenspeed/issues/2758) | [Feature] EAGLE-4 / EAGLE-Harness on AMD MI355X (gfx950): summary and open items |
+
+### vllm-project/vllm · 3 个 Issue
+
+| 创建日期 | 主题 | 状态 | Issue | 标题 |
+|---|---|---|---|---|
+| 2026-10-21 | 滑动窗口 Attention 正确性 | Closed | [Issue #62828](https://github.com/vllm-project/vllm/issues/62828) | [Bug][ROCm]: ROCM_ATTN sliding-window kernels output NaN when an out-of-window KV slot holds NaN/Inf |
+| 2026-10-20 | Unified Attention 正确性 | Closed | [Issue #62606](https://github.com/vllm-project/vllm/issues/62606) | [Bug][ROCm]: ROCM_AITER_UNIFIED_ATTN gives wrong output on gfx950 when a layer's KV cache is 2–4 GiB |
+| 2026-10-15 | DFlash2 推测解码性能 | Open | [Issue #61761](https://github.com/vllm-project/vllm/issues/61761) | [RFC]: DFlash2 speculative decoding performance on ROCm (MI355X) |
+
+### sgl-project/sglang · 1 个 Issue
+
+| 创建日期 | 主题 | 状态 | Issue | 标题 |
+|---|---|---|---|---|
+| 2026-04-18 | InferenceX / Qwen3.5 FP8 精度 | Closed | [Issue #23084](https://github.com/sgl-project/sglang/issues/23084) | [Bug][ROCm][MI355X] Qwen3.5-397B-A17B-FP8 accuracy drop when tp=2 ep=2 with shared_experts_fusion is enabled |
+
+### verl-project/verl-SpeCo · 1 个 Issue
+
+| 创建日期 | 主题 | 状态 | Issue | 标题 |
+|---|---|---|---|---|
+| 2026-11-03 | verl-SpeCo 在线协同训练 | Open | [Issue #140](https://github.com/verl-project/verl-SpeCo/issues/140) | Tracking: DFlash co-training on ROCm (MI355X) and SGLang 0.5.16 |
+
+### vllm-project/humming · 1 个 Issue
+
+| 创建日期 | 主题 | 状态 | Issue | 标题 |
+|---|---|---|---|---|
+| 2026-10-29 | Humming 量化 | Closed | [Issue #181](https://github.com/vllm-project/humming/issues/181) | [RFC] ROCm (AMD MI355X / gfx950) support |
 
 ## 主题索引
 
@@ -262,7 +300,7 @@ GitHub 作者 [zhentaocc](https://github.com/zhentaocc) · 2026 年 1 月 1 日�
 |---|---|---|---|---|
 | 2026-04-15 | Qwen3.5 推理优化 | Open [PR #242](https://github.com/sgl-project/sgl-cookbook/pull/242) | \[AMD\]\[MI30X\]Update qwen35 cookbook to use aiter backend | — |
 
-## 关联 issue 索引
+## PR 引用或关联的 issue 索引
 
 - [XinyuJiangCMU/miles#1](https://github.com/XinyuJiangCMU/miles/issues/1) — \[Roadmap\] Miles AMD Development
 - [lightseekorg/tokenspeed#2758](https://github.com/lightseekorg/tokenspeed/issues/2758) — \[Feature\] EAGLE-4 / EAGLE-Harness on AMD MI355X (gfx950): summary and open items
